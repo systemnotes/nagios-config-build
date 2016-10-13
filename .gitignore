@@ -1,0 +1,4 @@
+# ignore all files in the output directory
+output/
+# ignore test hosts .dat file, so we can use real hostnames for testing
+linux-hosts.dat
